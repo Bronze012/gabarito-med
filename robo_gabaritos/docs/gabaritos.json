@@ -129,7 +129,9 @@
      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_GB_impresso_D2_CD12.pdf"
     }
    ],
-   "log": [],
+   "log": [
+    "gabarito final desde 2026-11-18; robô parou de conferir esta prova"
+   ],
    "versoes": {
     "Dia 1 · Amarelo (caderno 2)": {
      "dia": 1,
@@ -1372,5 +1374,5 @@
    ]
   }
  },
- "verificado": "2026-11-28T10:44-03:00"
+ "verificado": "2026-11-28T11:27-03:00"
 }
