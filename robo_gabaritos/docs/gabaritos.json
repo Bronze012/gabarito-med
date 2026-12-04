@@ -45,12 +45,6 @@
      "quando": "2026-11-03T05:00-03:00"
     },
     {
-     "titulo": "Gabarito UFPR 2027 é divulgado; saiba como acessar - Quero Bolsa",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWUJhWkFxRjVCVE1na1RHMWtERXRTSDBKaWQ0SlNwa1pUd1BTc3g3T3l6WGVLcDhMRGN2eFlhZkZmRUVxNzYwOHR6NEJxT1VLdkNHN0VPUjdxUktPSlFtNUNvUmVDdFZiQ216OUtxamhvUnd0dTJxSUEtLXFEaWt0bnZyeHJxR2RPNkhZ?oc=5",
-     "fonte": "Quero Bolsa",
-     "quando": "2026-11-05T05:00-03:00"
-    },
-    {
      "titulo": "Quando sai o gabarito da UFPR 2027? - Quero Bolsa",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZ05udVppZDlpTnZpVXZUVmp6YlB3SXVZd1Z5ZC01d3Q2T2pVeEJhXzRQcFd3dkdqWXhyWG0xV2diNXpXbXB0SHNZZ2VVdVhkMjdnZ3JjS0NTcEhUR1p4TEtxYnFrTnVfVEZZMnl1NHdUZDJK?oc=5",
      "fonte": "Quero Bolsa",
@@ -1351,13 +1345,13 @@
     }
    ],
    "log": [],
-   "status": "preliminar",
+   "status": "definitivo",
    "gab": {
     "1": "E",
     "2": "B",
     "3": "A",
     "4": "E",
-    "5": "D",
+    "5": "X",
     "6": "B",
     "7": "C",
     "8": "D",
@@ -1429,7 +1423,7 @@
     "74": "E",
     "75": "C",
     "31": "A",
-    "32": "B",
+    "32": "X",
     "33": "A",
     "34": "C",
     "35": "E",
@@ -1483,7 +1477,7 @@
      "118": "D",
      "119": "A",
      "120": "A",
-     "121": "D",
+     "121": "X",
      "122": "B",
      "123": "B",
      "124": "C",
@@ -1653,7 +1647,10 @@
     "59": "GEOGRAFIA",
     "60": "GEOGRAFIA"
    },
-   "anuladas": [],
+   "anuladas": [
+    5,
+    32
+   ],
    "nome": "UFRGS 2027",
    "noticias": [
     {
@@ -1670,7 +1667,8 @@
     }
    ],
    "desde": {
-    "preliminar": "2026-11-30T09:29-03:00"
+    "preliminar": "2026-11-30T09:29-03:00",
+    "definitivo": "2026-12-04T16:16-03:00"
    }
   },
   "pucrs27": {
@@ -1695,5 +1693,5 @@
    ]
   }
  },
- "verificado": "2026-12-04T07:25-03:00"
+ "verificado": "2026-12-04T16:16-03:00"
 }
