@@ -42,7 +42,7 @@
      "titulo": "Quando sai o gabarito da UFPR 2027? - Quero Bolsa",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZ05udVppZDlpTnZpVXZUVmp6YlB3SXVZd1Z5ZC01d3Q2T2pVeEJhXzRQcFd3dkdqWXhyWG0xV2diNXpXbXB0SHNZZ2VVdVhkMjdnZ3JjS0NTcEhUR1p4TEtxYnFrTnVfVEZZMnl1NHdUZDJK?oc=5",
      "fonte": "Quero Bolsa",
-     "quando": "2026-12-02T05:00-03:00"
+     "quando": "2026-11-01T14:13-03:00"
     },
     {
      "titulo": "UFPR divulga gabarito do Vestibular 2027: veja respostas da prova - Vestibular – Brasil Escola",
@@ -1677,7 +1677,14 @@
    "links": [],
    "status": "aguardando",
    "nome": "PUCRS 2027",
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Vestibular de Verão movimenta câmpus da PUCRS neste sábado - Correio do Povo",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYzJSZzlEYTQ0UVhNVUIzTkxRcThTOF81VkFZWllRNWZpUGlObU5XU3habWItbDZ4bEZqdjZBZkx2djY4WGtoMV82QkhXX3h4WVZpbTFwZnFiMkoxYzlQeS1aVlNNT0RfZHRuMllNclctZVozRllaY0hFRk1Pd2k2VjB3Y2Y3QTFmSDJod0U2Z0R3Z21RQUZKalotQ1d5MnBkc0pIWUdvTEl6M21CUzE4YVp1WURpdDhFT2pXYnpxcw?oc=5",
+     "fonte": "Correio do Povo",
+     "quando": "2026-12-05T13:53-03:00"
+    }
+   ],
    "desde": {}
   },
   "fmv27": {
@@ -1695,5 +1702,5 @@
    ]
   }
  },
- "verificado": "2026-12-05T06:57-03:00"
+ "verificado": "2026-12-05T15:32-03:00"
 }
