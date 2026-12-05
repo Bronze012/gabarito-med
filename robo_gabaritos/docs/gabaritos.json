@@ -1672,11 +1672,13 @@
    }
   },
   "pucrs27": {
+   "fontes": [],
+   "log": [],
+   "links": [],
    "status": "aguardando",
    "nome": "PUCRS 2027",
-   "log": [
-    "robô começa a vigiar em 2026-12-05"
-   ]
+   "noticias": [],
+   "desde": {}
   },
   "fmv27": {
    "status": "aguardando",
@@ -1693,5 +1695,5 @@
    ]
   }
  },
- "verificado": "2026-12-04T22:56-03:00"
+ "verificado": "2026-12-05T06:57-03:00"
 }
