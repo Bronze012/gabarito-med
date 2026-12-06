@@ -39,16 +39,16 @@
    "nome": "UFPR 2027",
    "noticias": [
     {
-     "titulo": "Quando sai o gabarito da UFPR 2027? - Quero Bolsa",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZ05udVppZDlpTnZpVXZUVmp6YlB3SXVZd1Z5ZC01d3Q2T2pVeEJhXzRQcFd3dkdqWXhyWG0xV2diNXpXbXB0SHNZZ2VVdVhkMjdnZ3JjS0NTcEhUR1p4TEtxYnFrTnVfVEZZMnl1NHdUZDJK?oc=5",
-     "fonte": "Quero Bolsa",
-     "quando": "2026-11-01T14:13-03:00"
-    },
-    {
      "titulo": "UFPR divulga gabarito do Vestibular 2027: veja respostas da prova - Vestibular – Brasil Escola",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlhEMFFneFpneEhDakdqcXNCbVAyS2hBdHBVWmhaelIyTnByZWNGMnhKOHU2Rldvcl9FU3FWNWVmM1lyajBWRXZGd21sektVQXk5TlVXRmYyVnMxOVp4UXN5VGlXeHdCTkhadjZnQVUyelRBeGo3Y21NcEhkWWc1c2MxNktTN0VkZ2lPbXBRRDhOWkpsYnZiYllxT1FYU2FhcjRITks0RnRFektENmfSAbMBQVVfeXFMTTdqeldpLTNBWmhZMGY3RUlpSmJTaFc5TEZHZFUtNmwtWnlvQ0c4YWlPa1FNSGhCRkZob2FmUnc5UzRJMnhBUnNsQ2FFZGhNaGZTQ29BQ0RzVl8yZmpDZUZkeXVKRl91cEZ3Y2wwZldGcm1GY050c3Z3YVgxMUEzX2d2TlphZUxTblJyVTN3QmpwcVJ4UFZKaW5ucFlaR0tFMlJ2TElpNFViV3ktd3NZSDNiUGc?oc=5",
      "fonte": "Vestibular – Brasil Escola",
      "quando": "2026-11-03T05:00-03:00"
+    },
+    {
+     "titulo": "Quando sai o gabarito da UFPR 2027? - Quero Bolsa",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZ05udVppZDlpTnZpVXZUVmp6YlB3SXVZd1Z5ZC01d3Q2T2pVeEJhXzRQcFd3dkdqWXhyWG0xV2diNXpXbXB0SHNZZ2VVdVhkMjdnZ3JjS0NTcEhUR1p4TEtxYnFrTnVfVEZZMnl1NHdUZDJK?oc=5",
+     "fonte": "Quero Bolsa",
+     "quando": "2026-11-01T14:13-03:00"
     },
     {
      "titulo": "Gabarito UFPR 2027: confira as 80 respostas da prova objetiva e as 16 questões de Música; veja o gabarito completo - Portal de Camaquã",
@@ -1688,11 +1688,15 @@
    "desde": {}
   },
   "fmv27": {
+   "fontes": [],
+   "log": [
+    "https://www.vunesp.com.br/FSMV2602: HTTP 403"
+   ],
+   "links": [],
    "status": "aguardando",
    "nome": "Medicina Moinhos (FMV) 2027",
-   "log": [
-    "robô começa a vigiar em 2026-12-06"
-   ]
+   "noticias": [],
+   "desde": {}
   },
   "pss3_27": {
    "status": "aguardando",
@@ -1702,5 +1706,5 @@
    ]
   }
  },
- "verificado": "2026-12-05T21:32-03:00"
+ "verificado": "2026-12-06T05:08-03:00"
 }
