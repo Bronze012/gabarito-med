@@ -39,12 +39,6 @@
    "nome": "UFPR 2027",
    "noticias": [
     {
-     "titulo": "Quando sai o gabarito da UFPR 2027? - Quero Bolsa",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZ05udVppZDlpTnZpVXZUVmp6YlB3SXVZd1Z5ZC01d3Q2T2pVeEJhXzRQcFd3dkdqWXhyWG0xV2diNXpXbXB0SHNZZ2VVdVhkMjdnZ3JjS0NTcEhUR1p4TEtxYnFrTnVfVEZZMnl1NHdUZDJK?oc=5",
-     "fonte": "Quero Bolsa",
-     "quando": "2026-11-01T14:13-03:00"
-    },
-    {
      "titulo": "UFPR divulga gabarito do Vestibular 2027: veja respostas da prova - Vestibular – Brasil Escola",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlhEMFFneFpneEhDakdqcXNCbVAyS2hBdHBVWmhaelIyTnByZWNGMnhKOHU2Rldvcl9FU3FWNWVmM1lyajBWRXZGd21sektVQXk5TlVXRmYyVnMxOVp4UXN5VGlXeHdCTkhadjZnQVUyelRBeGo3Y21NcEhkWWc1c2MxNktTN0VkZ2lPbXBRRDhOWkpsYnZiYllxT1FYU2FhcjRITks0RnRFektENmfSAbMBQVVfeXFMTTdqeldpLTNBWmhZMGY3RUlpSmJTaFc5TEZHZFUtNmwtWnlvQ0c4YWlPa1FNSGhCRkZob2FmUnc5UzRJMnhBUnNsQ2FFZGhNaGZTQ29BQ0RzVl8yZmpDZUZkeXVKRl91cEZ3Y2wwZldGcm1GY050c3Z3YVgxMUEzX2d2TlphZUxTblJyVTN3QmpwcVJ4UFZKaW5ucFlaR0tFMlJ2TElpNFViV3ktd3NZSDNiUGc?oc=5",
      "fonte": "Vestibular – Brasil Escola",
@@ -57,16 +51,16 @@
      "quando": "2026-12-14T05:00-03:00"
     },
     {
-     "titulo": "Gabarito UFPR 2027: confira as 80 respostas da prova objetiva e as 16 questões de Música; veja o gabarito completo - Portal de Camaquã",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVZpTkdRbEtzUG5MbHZmc0FDUUNOUzhjV09wUWtZVXdPa0JCR0ZKbGh0YjhuV1dXLVBrd2NsWnJURmQwZkNIRmRXYmh6V09aLVdGU0ZaOWV4Q05vM0dDWW9jc2o5QUtqdXNNZ005c1FVMXZZay1tZEVDXzBwNEVzVzFUeUlDZ1NLcnZVZGdaenZGems1ZlJTblBkRUQxMEtwTEVkbzVtenZxeHJLR1FtRUNDTXpIel9CWU5uMDdoTzJqN3R6YzdmUzV4anhtTEFXZUg0V0dPVkE3Z25Da2M4OGZrYm1GRVlyUTRSeVA0ZHdJcmtEanIyZ3pER3Q?oc=5",
-     "fonte": "Portal de Camaquã",
-     "quando": "2026-11-03T15:48-03:00"
-    },
-    {
      "titulo": "Gabarito UFPR 2027: confira respostas oficiais - CenárioMT",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONHZWZFVoX2xXZC1UTVlpOFRkbE1ZZzFfSUtXeDhSc0RBRGhWWGg0MXhKZUFlcWtVSE8yZU02SDlNekczRUNjMlVHWXJ1cUdjdzZQWGdiaC1rUmhXNkNwRkJXcHNhRlVrTDR3R0RxM2JrXzN2V0k2T1pCWnoyMGl4aUJYMA?oc=5",
      "fonte": "CenárioMT",
      "quando": "2026-11-03T05:00-03:00"
+    },
+    {
+     "titulo": "Gabarito UFPR 2027: confira as 80 respostas da prova objetiva e as 16 questões de Música; veja o gabarito completo - Portal de Camaquã",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVZpTkdRbEtzUG5MbHZmc0FDUUNOUzhjV09wUWtZVXdPa0JCR0ZKbGh0YjhuV1dXLVBrd2NsWnJURmQwZkNIRmRXYmh6V09aLVdGU0ZaOWV4Q05vM0dDWW9jc2o5QUtqdXNNZ005c1FVMXZZay1tZEVDXzBwNEVzVzFUeUlDZ1NLcnZVZGdaenZGems1ZlJTblBkRUQxMEtwTEVkbzVtenZxeHJLR1FtRUNDTXpIel9CWU5uMDdoTzJqN3R6YzdmUzV4anhtTEFXZUg0V0dPVkE3Z25Da2M4OGZrYm1GRVlyUTRSeVA0ZHdJcmtEanIyZ3pER3Q?oc=5",
+     "fonte": "Portal de Camaquã",
+     "quando": "2026-11-03T15:48-03:00"
     }
    ],
    "desde": {}
@@ -1726,5 +1720,5 @@
    ]
   }
  },
- "verificado": "2026-12-16T00:10-03:00"
+ "verificado": "2026-12-16T11:13-03:00"
 }
