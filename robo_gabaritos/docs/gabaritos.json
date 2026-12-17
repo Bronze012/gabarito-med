@@ -8,7 +8,33 @@
     "definitivo/Geral.pdf: ainda não publicado",
     "provisorio/Geral.pdf: ainda não publicado"
    ],
-   "links": [],
+   "links": [
+    {
+     "url": "https://sistemas.nc.ufpr.br/recursoPS/login",
+     "titulo": "Consulta ao gabarito definitivo do modelo de prova realizado e resposta aos recursos interpostos",
+     "nome": "NC-UFPR"
+    },
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+     "titulo": "",
+     "nome": "NC-UFPR"
+    },
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/010.pdf",
+     "titulo": "",
+     "nome": "NC-UFPR"
+    },
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/provisorio/010.pdf",
+     "titulo": "",
+     "nome": "NC-UFPR"
+    },
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/provisorio/geral.pdf",
+     "titulo": "",
+     "nome": "NC-UFPR"
+    }
+   ],
    "status": "aguardando",
    "nome": "UFPR 2027",
    "noticias": [
@@ -17,6 +43,12 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWUJhWkFxRjVCVE1na1RHMWtERXRTSDBKaWQ0SlNwa1pUd1BTc3g3T3l6WGVLcDhMRGN2eFlhZkZmRUVxNzYwOHR6NEJxT1VLdkNHN0VPUjdxUktPSlFtNUNvUmVDdFZiQ216OUtxamhvUnd0dTJxSUEtLXFEaWt0bnZyeHJxR2RPNkhZ?oc=5",
      "fonte": "Quero Bolsa",
      "quando": "2026-11-05T05:00-03:00"
+    },
+    {
+     "titulo": "Resultado UFPR 2027: confira as notas e resultados - FiiBrasil",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91eXVvemVmYVFlbkk1WjlWc0w3OTRFUVRSWUN1Q1A3WDI2ejlxWFRseGhPUVIzc3ZMSHdBamo5QnE1cUlNX01FcWh6N2I3dnRscFQtZkdfX25hd253TlhiMTUtam9hNS1YWDRmVkJCLUo4M1BIaFBnZjZDaw?oc=5",
+     "fonte": "FiiBrasil",
+     "quando": "2026-12-14T05:00-03:00"
     },
     {
      "titulo": "UFPR divulga gabarito do Vestibular 2027: veja respostas da prova - Vestibular – Brasil Escola",
@@ -37,16 +69,22 @@
      "quando": "2026-11-01T04:00-03:00"
     },
     {
-     "titulo": "Resultado UFPR 2027: confira as notas e resultados - FiiBrasil",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91eXVvemVmYVFlbkk1WjlWc0w3OTRFUVRSWUN1Q1A3WDI2ejlxWFRseGhPUVIzc3ZMSHdBamo5QnE1cUlNX01FcWh6N2I3dnRscFQtZkdfX25hd253TlhiMTUtam9hNS1YWDRmVkJCLUo4M1BIaFBnZjZDaw?oc=5",
-     "fonte": "FiiBrasil",
-     "quando": "2026-12-14T05:00-03:00"
-    },
-    {
      "titulo": "UFPR 2027: confira o gabarito preliminar - Blog do Vestibular",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkNBQ1M1RU1DcnAzSUxCLW1uc0V4OTEzLTBZNHJ4NWlETkZhcGdTTjB3M0xwLXQxQnZzZGRndE5UeWFZMlpZdWxkbGN0UTJpSTJPdWhheHp2a2h5QVpjQ0I0aVdpQkpvRDdFUi1IWU1CTy1Wbmltc0JMUDhPa201NG5TaEgwS0lfNjFMRXpuajJmQQ?oc=5",
      "fonte": "Blog do Vestibular",
      "quando": "2026-11-03T05:00-03:00"
+    },
+    {
+     "titulo": "Quando sai o gabarito da UFPR 2027? - Quero Bolsa",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZ05udVppZDlpTnZpVXZUVmp6YlB3SXVZd1Z5ZC01d3Q2T2pVeEJhXzRQcFd3dkdqWXhyWG0xV2diNXpXbXB0SHNZZ2VVdVhkMjdnZ3JjS0NTcEhUR1p4TEtxYnFrTnVfVEZZMnl1NHdUZDJK?oc=5",
+     "fonte": "Quero Bolsa",
+     "quando": "2026-11-01T14:13-03:00"
+    },
+    {
+     "titulo": "UFPR 2027: notas do vestibular são divulgadas; veja como acessar - Quero Bolsa",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YbGIzRDNkVGVnSWNhNjRXNVBmQVNmM0t1UzJvWHB6cWFuRUpfZ0hfSmQ1U3BiT2NCS3pIeE1sNXp2UTlZeTcyZXFRaEFOZkVId0FlZDJpWGJRQnhoR3RZNVQwd2g5ajVETEJmODNlVHFXT01XRm4zUWViU1JLWUk?oc=5",
+     "fonte": "Quero Bolsa",
+     "quando": "2026-12-14T13:31-03:00"
     },
     {
      "titulo": "Gabarito UFPR 2027: confira respostas oficiais - CenárioMT",
@@ -1718,5 +1756,5 @@
    ]
   }
  },
- "verificado": "2026-12-17T12:21-03:00"
+ "verificado": "2026-12-17T16:49-03:00"
 }
