@@ -51,16 +51,16 @@
      "quando": "2026-11-03T05:00-03:00"
     },
     {
-     "titulo": "Vestibular UFPR 2027: acompanhe a atualização do gabarito e lista de aprovados - Portal PNE",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kVTJHMmUyRXBmLVFzRkwxZDN5U3RaYUF2aFAxOGUwYVlydnZXbVNzNFBiVFp2YmU2Q2VBSzB4SmVVcEFqenAxTGNBaDB5NktndGVXUnZDMk5PMzI1XzliaWlURzFmSjhfUmxDcXZSUk5BcF8yTktR?oc=5",
-     "fonte": "Portal PNE",
-     "quando": "2026-11-01T04:00-03:00"
-    },
-    {
      "titulo": "Resultado UFPR 2027: confira as notas e resultados - FiiBrasil",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91eXVvemVmYVFlbkk1WjlWc0w3OTRFUVRSWUN1Q1A3WDI2ejlxWFRseGhPUVIzc3ZMSHdBamo5QnE1cUlNX01FcWh6N2I3dnRscFQtZkdfX25hd253TlhiMTUtam9hNS1YWDRmVkJCLUo4M1BIaFBnZjZDaw?oc=5",
      "fonte": "FiiBrasil",
      "quando": "2026-12-14T05:00-03:00"
+    },
+    {
+     "titulo": "Vestibular UFPR 2027: acompanhe a atualização do gabarito e lista de aprovados - Portal PNE",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kVTJHMmUyRXBmLVFzRkwxZDN5U3RaYUF2aFAxOGUwYVlydnZXbVNzNFBiVFp2YmU2Q2VBSzB4SmVVcEFqenAxTGNBaDB5NktndGVXUnZDMk5PMzI1XzliaWlURzFmSjhfUmxDcXZSUk5BcF8yTktR?oc=5",
+     "fonte": "Portal PNE",
+     "quando": "2026-11-01T04:00-03:00"
     },
     {
      "titulo": "Candidatos chegam atrasados, não conseguem entrar, e alegam erro na informação sobre local de prova da UFPR - CBN Curitiba",
@@ -1744,5 +1744,5 @@
    ]
   }
  },
- "verificado": "2026-12-31T20:29-03:00"
+ "verificado": "2027-01-01T00:54-03:00"
 }
